@@ -1,0 +1,32 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="10dp" android:background="#111820">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:id="@+id/title" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:text="CAR MONITOR  •  HONDA FREED" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="12sp"/>
+        <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="OFFLINE" android:textColor="#FF963B" android:textSize="10sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:gravity="center" android:paddingTop="6dp">
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:text="SPEED" android:textColor="#AAB8C5" android:textSize="9sp"/>
+            <TextView android:id="@+id/speed" android:text="—" android:textColor="#FF963B" android:textSize="24sp" android:textStyle="bold"/>
+            <TextView android:text="km/h" android:textColor="#AAB8C5" android:textSize="9sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:text="RPM" android:textColor="#AAB8C5" android:textSize="9sp"/>
+            <TextView android:id="@+id/rpm" android:text="—" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold"/>
+            <TextView android:text="об/мин" android:textColor="#AAB8C5" android:textSize="9sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:text="COOLANT" android:textColor="#AAB8C5" android:textSize="9sp"/>
+            <TextView android:id="@+id/temp" android:text="—" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold"/>
+            <TextView android:text="°C" android:textColor="#AAB8C5" android:textSize="9sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+            <TextView android:text="VOLTAGE" android:textColor="#AAB8C5" android:textSize="9sp"/>
+            <TextView android:id="@+id/voltage" android:text="—" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold"/>
+            <TextView android:text="V" android:textColor="#AAB8C5" android:textSize="9sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
